@@ -1,0 +1,8 @@
+# Consumer App Dependencies
+# =========================
+# This standalone consumer only needs kafka-python.
+# No Django, no MySQL driver required — the consumer
+# does not interact with the web framework or database.
+# It only reads events from the Kafka broker.
+
+kafka-python==3.0.8
